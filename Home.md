@@ -1,14 +1,15 @@
-Aquest repositori conté informació sobre els diferents programes per poder rebre imatges dels satèl·lits NOAA. Forma part de la 3a jornada STEM de l'espai. El repositori s'organitza dos grans apartats: un apartat on es pot trobar tots els manuals d'instal·lació i un altre amb manuals d'usuari.
+Aquest repositori conté informació sobre els diferents programes per poder rebre imatges dels satèl·lits NOAA (18, 15 i 19). Actualment, l'experiència s'ha realitzat amb un ordinador que conté el sistema operatiu [GNU-Linux](https://www.gnu.org/distros/distros.html), enconcret amb el sistema [Ubuntu 20.04 LTS](https://ubuntu.com/download/desktop). El conjunt de programes que es fan servir es llisten a continuació:
 
-## Manuals d'instal·lació
+- [Gqrx](https://github.com/csete/gqrx) és un programari lliure orientat a comunicar-se amb diferents mòduls de Software Defined Radio (SDR). Aquest programari també inclou un conjunt d'eines per visualitzar i enregistrar l'espectre freqüencial de la senyal rebuda.  
+- [GPredict](https://github.com/csete/gpredict) és un programari lliure que permet preveure la trajectòria dels satèl·lits i estimar les passades d'aquests en una localització concreta.
+- [noaa-apt](https://github.com/martinber/noaa-apt) és un programari lliure orientat a processar dades de diferents satèl·lits meteorològics i convert-les en imatges. 
+- El [RTL-SDR Nooelec](https://nooelec.com/store/nesdr-smart.html) requereix uns drivers específics per poder ser operat des de l'ordinador. Informació sobre aquest procediment es pot trobar en [aquesta pàgina]() de la wiki.
 
-- [[Manual d'instal·lació dels drivers pel RTL-SDR de Nooelec]]
-- [[Manual per instal·lar el programa Gqrx]]
-- [[Manual per instal·lar el programa noaa-apt]]
-- [[Manual per instal·lar el programa GPredict]]
+## Manuals del programari
 
-## Manuals d'usuari
+- [[Manual del RTL-SDR de Nooelec]]
+- [[Manual del programa Gqrx]]
+- [[Manual del programa noaa-apt]]
+- [[Manual del programa GPredict]]
 
-- [[Manual d'usuari del programa Gqrx]]
-- [[Manual d'usuari del programa noaa-apt]]
 
