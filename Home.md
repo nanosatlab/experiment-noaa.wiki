@@ -5,11 +5,8 @@ Aquest repositori conté informació sobre els diferents programes per poder reb
 - [noaa-apt](https://github.com/martinber/noaa-apt) és un programari lliure orientat a processar dades de diferents satèl·lits meteorològics i convert-les en imatges. Informació sobre aquest programa es pot trobar en [aquesta pàgina](https://github.com/nanosatlab/experiment-noaa/wiki/Programa-noaa-apt) de la wiki.
 - El [RTL-SDR Nooelec](https://nooelec.com/store/nesdr-smart.html) requereix uns drivers específics per poder ser operat des de l'ordinador. Informació sobre aquest driver es pot trobar en [aquesta pàgina](https://github.com/nanosatlab/experiment-noaa/wiki/Drivers-del-RTL-SDR-de-Nooelec) de la wiki.
 
-## Manuals del programari
+Tots aquests programes són necessaris per poder dur a terme la captura i processament de les imatges transmesses pels satèl·lits NOAA. Si durant el procés d'instal·lació o manipulació del programari trobeu cap problema, podeu aixecar un dubte en la finestra de "issues" d'aquest repositori.
 
-- [[Manual del RTL-SDR de Nooelec]]
-- [[Manual del programa Gqrx]]
-- [[Manual del programa noaa-apt]]
-- [[Manual del programa GPredict]]
-
+# Manteniment del repositori
+Aquest repositori està mantingut per [@Zosoworld](https://github.com/Zosoworld) i [@Noitty](https://github.com/Noitty).
 
