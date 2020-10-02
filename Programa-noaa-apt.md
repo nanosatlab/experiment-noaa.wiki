@@ -14,10 +14,6 @@ Sempre que obrim el programa apareix la finestra principal. Aquesta finestra es 
   * El menú `Processing` permet processar les dades del fitxer descodificat per generar la imatge resultat. En aquest menú es pot també visualitzar aquesta imatge resultant.
   * El menú `Saving` permet enregistrar la imatge resultant amb el format PNG dins de l'ordinador.​
 
-<p align="center">
-  <img src="https://i.imgur.com/PqM9CYr.png">
-</p>
-
 # Generar i enregistrar una imatge desde un fitxer audio
 Mitjançant el programa Gqrx disposarem d'un fitxer .wav (audio) que correspon a les dades rebudes del satèl·lit. Per poder processar aquest fitxer i aconseguir la imatge resultant, heu de seguir les següents instruccions:
     
