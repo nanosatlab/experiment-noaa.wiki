@@ -1,0 +1,70 @@
+# Construcció d'una antena helicoidal quadrifilar
+Les antenes helicoidals proporcionen un bon guany amb un diagrama de radiació de tipus lleugerament direccional en la direcció de l'eix de l'helicoide. 
+
+## Material
+- 1 metre de tub de PVC de 50mm de diàmetre ([Enllaç](https://www.bricomart.es/tubo-o50mm-3m-pvc.html))
+- 4 metres de cinta galvanitzada ([Enllaç](https://www.bricomart.es/cinta-perforada-17-x-0-8-mm-galvanizada-index-10-m.html))
+- 2 metres de vareta amb rosca d'acer inoxidable M6 ([Enllaç](https://www.bricomart.es/varilla-roscada-acero-inoxidable-a2-m-6-mm-1-m.html))
+- Tap de PVC de 50mm femella ([Enllaç](https://www.bricomart.es/tapon-o50mm-pvc-presion-hembra.html))
+- 6 terminals rodons M6 ([Enllaç](https://www.bricomart.es/50-ud-terminal-redondo-amarillo-6-6-mm.html))
+- ~30 volanderes d'acer inoxidable M6 ([Enllaç](https://www.bricomart.es/arandela-plana-din-9021-acero-inoxidable-a2-m6-100-uds.html))
+- ~30 rosques d'acer inoxidable M6 ([Enllaç](https://www.bricomart.es/tuerca-hexagonal-din-934-acero-inoxidable-a2-m6-100-uds.html))
+- ~1 metre de cable coaxial amb connector de tipus SMA ([Enllaç](https://cablematic.com/es/productos/cable-coaxial-hdf200-sma-macho-a-rsma-macho-1m-WG051/?cr=EUR&ct=ES))
+
+## Construcció de l'estructura
+<p align="center">
+    <img src="images/materials.jpg" width="600"/>
+</p>
+
+Abans de començar, s'ha de revisar que tots els materials necessaris per l'estructura estàn llestos i tallats a les mesures indicades. Les mesures de les varetes han de ser: 32 cm, 31 cm, 15 cm i 15 cm.
+
+<p align="center">
+    <img src="images/1.jpg" width="600"/>
+</p>
+
+1. Començar inserint la vareta de 32 cm a través del forat marcat amb una "D" del paper que posa 687.40 mm, deixant aproximadament el mateix espai per cada costat del tub.
+ 
+<p align="center">
+    <img src="images/2.jpg" width="600"/>
+</p>
+
+2. Fixar la vareta en el centre fent servir primer una volandera, i posteriorment una rosca per cadascun dels dos costats.
+
+<p align="center">
+    <img src="images/3.jpg" width="600"/>
+</p>
+
+3. Repetir el procés amb la vareta de 31 cm a través del forat marcat amb una "A" del mateix paper.
+
+<p align="center">
+    <img src="images/4.jpg" width="600"/>
+</p>
+
+4. Fixar la vareta amb més volanderes i rosques.
+
+<p align="center">
+    <img src="images/5.jpg" width="600"/>
+</p>
+
+5. Inserir les varetes de 15 cm en els forats del costat oposat al fet servir previament, deixant aproximadament 1 cm de vareta per dins del tub, i fixant-lo amb volanderes i rosques pels dos costats.
+
+<p align="center">
+    <img src="images/7.jpg" width="600"/> <img src="images/8.jpg" width="600"/>
+</p>
+
+## Connexió dels elements radiants
+<p align="center">
+    <img src="images/radiant_1.jpg" width="600"/>
+</p>
+
+<p align="center">
+    <img src="images/radiant_2.jpg" width="400"/>
+</p>
+
+<p align="center">
+    <img src="images/radiant_3.jpg" width="400"/>
+</p>
+
+<p align="center">
+    <img src="images/radiant_4.jpg" width="400"/>
+</p>
