@@ -53,6 +53,7 @@ Abans de començar, s'ha de revisar que tots els materials necessaris per l'estr
 </p>
 
 ## Connexió dels elements radiants
+
 <p align="center">
     <img src="images/radiant_1.jpg" width="600"/>
 </p>
@@ -76,3 +77,20 @@ Abans de començar, s'ha de revisar que tots els materials necessaris per l'estr
 </p>
 
 4. Si mirem l'antena finalitzada des d'adalt, podem observar com les 4 helicoides formen 2 cerces, un de mes petit (corresponent a l'helicoide interior), i un de mes gran (corresponent a l'helicoide exterior).
+
+## Connexió amb el cable d'antena
+Ara connectarem els elements radiants de l'antena amb el cable que ens permetrà accedir a la senyal que s'hi indueix. 
+
+<p align="center">
+    <img src="images/NOAA-Helix-Measurements-Electrical.png" width="600"/>
+</p>
+
+Fent servir els cables curts amb terminals, connectarem tal i com indica la figura les varetes de dues en dues. Seguidament, connectarem els terminals del cable d'antena en parells oposats, indiferentment de la polaritat.
+
+## Ajustament de les distàncies
+
+<p align="center">
+    <img src="images/NOAA-Helix-Measurements-Physical.png" width="600"/>
+</p>
+
+Fent servir la figura anterior, ajustarem les distancies des del tub de PVC fins a la cinta perforada en totes les varetes. 
