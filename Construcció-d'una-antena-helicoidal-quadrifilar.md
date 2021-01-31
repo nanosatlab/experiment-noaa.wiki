@@ -57,14 +57,22 @@ Abans de començar, s'ha de revisar que tots els materials necessaris per l'estr
     <img src="images/radiant_1.jpg" width="600"/>
 </p>
 
+1. La cinta perforada ha d'anar en cadascuna de les varetes, entremig de dues rosques i dues volanderes. Per la primera part del muntatge, no mesurarem les distancies, sino que ens centrarem en muntar els elements radiants tan bé com poguem. 
+
 <p align="center">
     <img src="images/radiant_2.jpg" width="400"/>
 </p>
+
+2. Primer començarem amb les cintes que formen l'helicoide interior (en el mateix costat que les varetes que en la part inferior es troben mes amunt). Agafarem les que tenen un total de 40 forats i les farem anar en sentit antihorari com es mostra en la figura.
 
 <p align="center">
     <img src="images/radiant_3.jpg" width="400"/>
 </p>
 
+3. Un cop acabat, repetirem el mateix procediment amb les cintes de 44 forats, i les varetes restants. 
+
 <p align="center">
     <img src="images/radiant_4.jpg" width="400"/>
 </p>
+
+4. Si mirem l'antena finalitzada des d'adalt, podem observar com les 4 helicoides formen 2 cerces, un de mes petit (corresponent a l'helicoide interior), i un de mes gran (corresponent a l'helicoide exterior).
