@@ -16,7 +16,7 @@ Les antenes helicoidals proporcionen un bon guany amb un diagrama de radiació d
     <img src="images/materials.jpg" width="600"/>
 </p>
 
-Abans de començar, s'ha de revisar que tots els materials necessaris per l'estructura estàn llestos i tallats a les mesures indicades. Les mesures de les varetes han de ser: 32 cm, 31 cm, 15 cm i 15 cm.
+Abans de començar, s'ha de revisar que tots els materials necessaris per l'estructura estan llestos i tallats a les mesures indicades. Les mesures de les varetes han de ser: 32 cm, 31 cm, 15 cm i 15 cm.
 
 <p align="center">
     <img src="images/1.jpg" width="600"/>
@@ -46,7 +46,7 @@ Abans de començar, s'ha de revisar que tots els materials necessaris per l'estr
     <img src="images/5.jpg" width="600"/>
 </p>
 
-5. Inserir les varetes de 15 cm en els forats del costat oposat al fet servir previament, deixant aproximadament 1 cm de vareta per dins del tub, i fixant-lo amb volanderes i rosques pels dos costats.
+5. Inserir les varetes de 15 cm en els forats del costat oposat al fet servir prèviament, deixant aproximadament 1 cm de vareta per dins del tub, i fixant-lo amb volanderes i rosques pels dos costats.
 
 <p align="center">
     <img src="images/7.jpg" width="600"/> <img src="images/8.jpg" width="600"/>
@@ -58,7 +58,7 @@ Abans de començar, s'ha de revisar que tots els materials necessaris per l'estr
     <img src="images/radiant_1.jpg" width="600"/>
 </p>
 
-1. La cinta perforada ha d'anar en cadascuna de les varetes, entremig de dues rosques i dues volanderes. Per la primera part del muntatge, no mesurarem les distancies, sino que ens centrarem en muntar els elements radiants tan bé com poguem. 
+1. La cinta perforada ha d'anar en cadascuna de les varetes, entremig de dues rosques i dues volanderes. Per la primera part del muntatge, no mesurarem les distancies, sinó que ens centrarem en muntar els elements radiants tan bé com puguem. 
 
 <p align="center">
     <img src="images/radiant_2.jpg" width="400"/>
@@ -76,7 +76,7 @@ Abans de començar, s'ha de revisar que tots els materials necessaris per l'estr
     <img src="images/radiant_4.jpg" width="400"/>
 </p>
 
-4. Si mirem l'antena finalitzada des d'adalt, podem observar com les 4 helicoides formen 2 cerces, un de mes petit (corresponent a l'helicoide interior), i un de mes gran (corresponent a l'helicoide exterior).
+4. Si mirem l'antena finalitzada des de dalt, podem observar com les 4 helicoides formen 2 cercles, un de mes petit (corresponent a l'helicoide interior), i un de mes gran (corresponent a l'helicoide exterior).
 
 ## Connexió amb el cable d'antena
 Ara connectarem els elements radiants de l'antena amb el cable que ens permetrà accedir a la senyal que s'hi indueix. 
