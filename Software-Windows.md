@@ -5,13 +5,6 @@ Per fer el seguiment de satèl·lits mitjançant Windows, ens descarregarem el s
 * [Orbitron](http://www.stoff.pl/downloads.php)
 * [VB Audio Cable](https://vb-audio.com/Cable/)
 
-### SDR Sharp
-A l'hora d'instal·lar SDR Sharp, executarem l'instal·lador i un cop ens pregunti, dins de l'apartat `Desde rtl-sdr.ru`, desactivarem aquells que comencin per `DSD` per un bug:
-
-![](https://i.imgur.com/LUQShKg.png)
-
-Un cop finalitzat, si en executar el software ens indica que necessitem el software `.NET`, el descarregarem i instal·larem. 
-
 ### Zadig
 Per tal que Windows reconegui el dispositiu RTL-SDR, farem servir Zadig. Un cop executat, farem clic en el botó `Install WCID Driver`. 
 
@@ -22,6 +15,17 @@ Un cop descomprimit, executarem l'arxiu `VBCABLE_Setup_x64.exe` com a administra
 Per acabar, anirem a `Panel de Control-> Sonido -> Grabar`, i modificarem les propietats de `CABLE Output` per tal de poder escoltar-lo:
 
 ![](https://i.imgur.com/sVzX0Dv.png)
+
+### SDR Sharp
+A l'hora d'instal·lar SDR Sharp, executarem l'instal·lador i un cop ens pregunti, dins de l'apartat `Desde rtl-sdr.ru`, desactivarem aquells que comencin per `DSD` per un bug:
+
+![](https://i.imgur.com/LUQShKg.png)
+
+Un cop finalitzat, si en executar el software ens indica que necessitem el software `.NET`, el descarregarem i instal·larem. 
+
+Seguidament, configurarem com a `Source` el `RTL-SDR (USB)`, i com a sortida de audio, el `CABLE Input`.
+
+![](https://i.imgur.com/iyxeQgP.png)
 
 ### Orbitron
 Un cop instal·lat, es possible que s'executi en pantalla completa. Fent servir `Alt + Enter` en podrem sortir. 
