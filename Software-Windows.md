@@ -1,7 +1,7 @@
 ## Instal·lació
 Per fer el seguiment de satèl·lits mitjançant Windows, ens descarregarem el següent software i l'instal·larem:
 * [WX to IMG](https://wxtoimgrestored.xyz/downloads/)
-* [SDR Sharp](https://airspy.com/download/)
+* [SDR Sharp amb plugins](https://airspy.com/?ddownload=5544)
 * [Orbitron](http://www.stoff.pl/downloads.php)
 * [VB Audio Cable](https://vb-audio.com/Cable/)
 
@@ -21,3 +21,4 @@ En la part inferior de la pantalla, anirem a la pestanya `Ubicación`
 ![](https://i.imgur.com/IVCR4fb.png)
 
 A la part dreta, escriurem en el camp de text la nostra ubicació, i la sel·leccionarem fent doble click. En la imatge superior podeu veure com les dades de l'esquerra s'han canviat a les de `Barcelona`.
+
